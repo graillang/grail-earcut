@@ -22,7 +22,7 @@ Vertices are numbered across all rings in order (outer ring first).
 Add the package to your project's `grail.pkg`:
 
 ```
-dep earcut https://github.com/sashaduke/grail-earcut
+dep earcut https://github.com/graillang/grail-earcut
 ```
 
 then `use earcut;` in your code. The module lives in `src/`.
